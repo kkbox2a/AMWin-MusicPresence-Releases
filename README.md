@@ -38,4 +38,12 @@ SHA-256 可用來核對下載內容。自動更新時，AMWin 另以內嵌公鑰
 
 本倉庫專供發行。需要特定版本的完整程式碼時，請在[該版本的 Assets](https://github.com/kkbox2a/AMWin-MusicPresence-Releases/releases) 選擇 `source-<提交編號>.zip`。GitHub 自動產生的 `Source code` 壓縮檔只包含這個發行倉庫的內容。
 
-[原始碼倉庫](https://github.com/kkbox2a/AMWin-MusicPresence) · [版本紀錄](https://github.com/kkbox2a/AMWin-MusicPresence/blob/main/CHANGELOG.md) · [回報問題](https://github.com/kkbox2a/AMWin-MusicPresence/issues) · [GPL-3.0 授權](https://github.com/kkbox2a/AMWin-MusicPresence/blob/main/LICENSE)
+[原始碼倉庫](https://github.com/kkbox2a/AMWin-MusicPresence) · [版本紀錄](https://github.com/kkbox2a/AMWin-MusicPresence/blob/main/CHANGELOG.md) · [回報問題](https://github.com/kkbox2a/AMWin-MusicPresence/issues)
+
+## 授權、原作者與贊助
+
+AMWin-MusicPresence 由 kkbox2a 從 [PKBeam 的 AMWin-RP v1.6.3](https://github.com/PKBeam/AMWin-RP/tree/v1.6.3) 修改，採用 [GPL-3.0](LICENSE)。內附的 [Discord RPC](https://github.com/kkbox2a/AMWin-MusicPresence/blob/main/ThirdParty/DiscordRPC/README.md) 源自 Lachee 的 discord-rpc-csharp，保留其 [MIT 授權與著作權聲明](https://github.com/kkbox2a/AMWin-MusicPresence/blob/main/ThirdParty/DiscordRPC/LICENSE)。
+
+原始碼倉庫的 [Ko-fi 贊助連結](https://ko-fi.com/PKBeam) 指向上游 AMWin-RP 原作者 **PKBeam**，款項由原作者收取。
+
+[技術架構與回歸測試](https://github.com/kkbox2a/AMWin-MusicPresence/blob/main/TECHNICAL_DOCS.md) · [OTA 信任過渡與發布規範](https://github.com/kkbox2a/AMWin-MusicPresence/blob/main/OTA-TRANSITION.md)
